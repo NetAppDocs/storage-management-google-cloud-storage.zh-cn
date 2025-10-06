@@ -1,0 +1,103 @@
+---
+sidebar: sidebar 
+permalink: task-add-gcp-bucket.html 
+keywords: google cloud storage buckets, google cloud storage, add buckets 
+summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台添加其他存储桶。 
+---
+= 添加 Google Cloud Storage 存储桶
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台添加其他存储桶。
+
+.步骤
+. 在系统页面中，双击 Google Cloud Storage 系统以查看 Google Cloud Storage 存储桶概览页面，然后单击 *添加存储桶*。
++
+将显示“添加存储桶”页面。
+
+. 在“项目详情”部分输入所需信息。
++
+** *存储桶名称* - 输入您想要使用的存储桶名称。 https://cloud.google.com/storage/docs/buckets#naming["请参阅 Google Cloud 文档了解命名要求"^] 。
+** *Google 项目* - 选择将成为存储桶所有者的 Google 项目。这可以是部署控制台代理的主要项目，也可以是不同的项目。如果您在下拉列表中没有看到任何其他项目，则说明您尚未将NetApp控制台服务帐户与其他项目关联。进入Google Cloud控制台，打开IAM服务，选择项目。将具有NetApp控制台角色的服务帐户添加到该项目。您需要对每个项目重复此步骤。注意：这是您为NetApp控制台设置的服务帐户， https://docs.netapp.com/us-en/console-setup-admin/task-set-up-permissions-google.html#set-up-permissions-for-the-connector["如本页所述"^] 。
+** *标签* - 标签是您的 Google Cloud 资源的元数据。创建存储桶时，最多可以添加 10 个标签键值对。https://cloud.google.com/compute/docs/labeling-resources["有关标签的更多信息，请参阅 Google Cloud 文档"^] 。
+
+
+. 在“位置”部分中，选择将创建存储桶的位置类型和区域（或多个区域）。您可以从三种不同类型的位置中进行选择。
++
+[cols="35,65"]
+|===
+| 如果您选择“位置类型”... | 然后选择... 
+
+
+| 地区 | 来自“可用区域”字段的单个区域。 
+
+
+| 双区域  a| 
+从“可用位置”字段中选择地理位置（单个大洲），然后在“可用区域”字段中选择两个区域。
+
+如果您希望在 15 分钟内保证所有新写入对象的地理冗余，可以启用“Turbo 复制”。
+
+
+
+| 多区域 | 来自“可用多区域”字段的地理多区域。 
+|===
++
+请注意，一旦您上传所有云存储数据，它就会在至少一个地理位置的至少两个区域内冗余。 https://cloud.google.com/storage/docs/locations["有关存储桶位置的更多信息，请参阅 Google Cloud 文档"^] 。
+
+. 在_存储类别_部分中，选择存储桶中对象使用的存储类别。您可以从四个存储类别中进行选择，也可以选择“Autoclass”，Google 会根据需要调整类别。
++
+** *标准* - 最适合频繁访问的数据（“热”数据）或仅存储短时间的数据。
+** *Nearline* - 一种低成本、高耐用性的存储服务，用于存储不经常访问的数据。
+** *Coldline* - 一种非常低成本、高度耐用的存储服务，用于存储不经常访问的数据。
+** *存档*——用于数据存档、在线备份和灾难恢复的成本最低、高度耐用的存储服务。
+** *自动分类* - 根据每个对象的访问模式自动将存储桶中的对象转换为适当的存储类。
++
+每个存储类别的成本和检索费用都不同。 https://cloud.google.com/storage/docs/storage-classes["有关存储类别的更多信息，请参阅 Google Cloud 文档"^] 。
+
+
+
+. 在“保护”部分中，选择是否要使用任何数据保护工具来保护存储桶中的对象，或者使用任何数据加密配置来保护对数据的访问。
++
+*数据保护工具*
+
++
+** *无* - 默认情况下，存储桶上未启用任何保护工具。
+** *对象版本控制* - 对象版本控制是一种将对象的多个版本保存在同一个存储桶中的方法。每次更新、替换或删除活动对象版本时，存储桶都会保留非当前对象版本 - 持续维护对象的受保护版本。当您选择“对象版本控制”时，您可以指定两个选项：
++
+*** *每个对象的最大版本数* - 输入每个将要创建的非当前版本的数量。
+*** *非当前版本过期时间* - 输入删除旧非当前对象的天数。
+
+
+** *保留策略* - 保留策略确保存储桶中的所有当前和未来对象在达到您在保留策略中定义的年龄之前不能被删除或替换。当您选择“保留策略”时，您可以指定两个选项：
++
+*** *保留对象* - 输入将保留对象的秒数、天数、月数或年数。
+*** *时间范围* - 选择时间以秒、天、月还是年为单位。
++
+对象版本控制和保留策略保护工具不能同时启用。请参阅 Google Cloud 文档 https://cloud.google.com/storage/docs/object-versioning["有关对象版本控制的更多信息"^]， 和 https://cloud.google.com/storage/docs/bucket-lock["有关保留策略的更多信息"^]。
+
+
+
+
+
++
+*数据加密工具*
+
++
+** *Google 管理的加密密钥* - 默认情况下，Google 管理的加密密钥用于加密您的数据。
+** *客户管理的加密密钥* - 您可以使用自己的客户管理密钥进行数据加密，而不是使用默认的 Google 管理的加密密钥。如果您打算使用自己的客户管理密钥，则需要先创建它们，以便您可以在此页面中选择密钥。
++
+键可以与存储桶位于同一个项目中，也可以选择不同的项目。
+
++
+请参阅 Google Cloud 文档 https://cloud.google.com/storage/docs/encryption/default-keys["有关 Google 管理的加密密钥的更多信息"^]， 和 https://cloud.google.com/storage/docs/encryption/customer-managed-keys["有关客户管理加密密钥的更多信息"^]。
+
+
+
+. 单击“*添加*”，存储桶即创建完成。
+
