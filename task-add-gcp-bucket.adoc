@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-add-gcp-bucket.html 
 keywords: google cloud storage buckets, google cloud storage, add buckets 
-summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台添加其他存储桶。 
+summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp Console添加其他存储桶。 
 ---
 = 添加 Google Cloud Storage 存储桶
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时�
 
 
 [role="lead"]
-当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台添加其他存储桶。
+当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp Console添加其他存储桶。
 
 .步骤
 . 在系统页面中，双击 Google Cloud Storage 系统以查看 Google Cloud Storage 存储桶概览页面，然后单击 *添加存储桶*。
@@ -24,7 +24,7 @@ summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时�
 . 在“项目详情”部分输入所需信息。
 +
 ** *存储桶名称* - 输入您想要使用的存储桶名称。 https://cloud.google.com/storage/docs/buckets#naming["请参阅 Google Cloud 文档了解命名要求"^] 。
-** *Google 项目* - 选择将成为存储桶所有者的 Google 项目。这可以是部署控制台代理的主要项目，也可以是不同的项目。如果您在下拉列表中没有看到任何其他项目，则说明您尚未将NetApp控制台服务帐户与其他项目关联。进入Google Cloud控制台，打开IAM服务，选择项目。将具有NetApp控制台角色的服务帐户添加到该项目。您需要对每个项目重复此步骤。注意：这是您为NetApp控制台设置的服务帐户， https://docs.netapp.com/us-en/console-setup-admin/task-set-up-permissions-google.html#set-up-permissions-for-the-connector["如本页所述"^] 。
+** *Google 项目* - 选择将成为存储桶所有者的 Google 项目。这可以是部署控制台代理的主要项目，也可以是不同的项目。如果您在下拉列表中没有看到任何其他项目，则说明您尚未将NetApp Console服务帐户与其他项目关联。进入Google Cloud控制台，打开IAM服务，选择项目。将具有NetApp Console角色的服务帐户添加到该项目。您需要对每个项目重复此步骤。注意：这是您为NetApp Console设置的服务帐户， https://docs.netapp.com/us-en/console-setup-admin/task-set-up-permissions-google.html#set-up-permissions-for-the-connector["如本页所述"^] 。
 ** *标签* - 标签是您的 Google Cloud 资源的元数据。创建存储桶时，最多可以添加 10 个标签键值对。https://cloud.google.com/compute/docs/labeling-resources["有关标签的更多信息，请参阅 Google Cloud 文档"^] 。
 
 

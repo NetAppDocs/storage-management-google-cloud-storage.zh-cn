@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-change-gcp-bucket-settings.html 
 keywords: google cloud storage buckets, google cloud storage, edit buckets, change buckets 
-summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台更改某些存储桶属性。 
+summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp Console更改某些存储桶属性。 
 ---
 = 更改 Google Cloud Storage 存储桶设置
 :hardbreaks:
@@ -14,18 +14,18 @@ summary: 当您的 Google Cloud Storage 系统在“系统”页面中可用时�
 
 
 [role="lead"]
-当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp控制台更改某些存储桶属性。
+当您的 Google Cloud Storage 系统在“系统”页面中可用时，您可以直接从NetApp Console更改某些存储桶属性。
 
 请注意，您无法更改存储桶名称、Google 项目或保护设置。
 
 您可以更改的存储桶属性包括：
 
 * 存储桶中所有未来对象的存储类别。
-* 您可以选择为存储桶中的对象添加、编辑和删除标签。
+* 您可以选择添加、编辑和删除存储桶中对象的标签。
 * Turbo 复制模式 - 仅当存储桶位于双区域位置时。
 
 
-您可以通过单击NetApp控制台直接更改这些存储桶设置image:button-horizontal-more.gif["三个点更多按钮"]然后对存储桶进行*编辑存储桶详细信息*。
+您可以通过单击NetApp Console直接更改这些存储桶设置image:button-horizontal-more.gif["三个点更多按钮"]然后对存储桶进行*编辑存储桶详细信息*。
 
 image:screenshot-edit-gcp-bucket.png["该屏幕截图显示了如何选择“编辑存储桶详细信息”按钮来编辑存储桶属性。"]
 
@@ -51,7 +51,7 @@ image:screenshot-edit-gcp-bucket.png["该屏幕截图显示了如何选择“编
 
 
 
-== 更改是否在双区域位置启用 Turbo 复制
+== 更改双区域位置是否启用 Turbo 复制
 
 如果存储桶位于双区域位置，您可以启用或禁用涡轮复制模式。  “Turbo 复制”使您能够在 15 分钟内保证所有新写入对象的地理冗余。
 

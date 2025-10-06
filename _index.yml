@@ -1,9 +1,9 @@
 ---
 indexpage:
   title: Google 云端存储文档
-  summary: 开始通过NetApp Console 使用 Google Cloud Storage。
+  summary: 开始使用 Google Cloud Storage 和NetApp Console。
   keywords: google cloud storage, bluexp, system, netapp console
-  lead: 开始通过NetApp Console 使用 Google Cloud Storage。
+  lead: 开始使用 Google Cloud Storage 和NetApp Console。
   tiles:
   - title: 开始使用
     links:
@@ -19,13 +19,13 @@ indexpage:
       url: task-gcp-enable-data-services.html
   - title: 更多信息
     links:
-    - title: 用于NetApp Console 之外的管理的 Google Cloud Storage 文档
+    - title: 用于NetApp Console之外的管理的 Google Cloud Storage 文档
       url: https://cloud.google.com/storage/docs/creating-buckets
   - title: 博客和社区
     links:
-    - title: NetApp控制台
+    - title: NetApp Console
       url: https://www.netapp.com/console
-    - title: NetApp数据服务
+    - title: NetApp Data Services
       url: https://www.netapp.com/data-services/
     - title: NetApp 社区
       url: https://community.netapp.com/

@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-gcp-enable-data-services.html 
 keywords: google buckets, google storage, google cloud storage working environment, google cloud storage buckets, system 
-summary: 当您在NetApp控制台中发现 Google Cloud Storage 存储桶时，您可以使用NetApp数据服务进行备份、分层和数据同步。 
+summary: 当您在NetApp Console中发现 Google Cloud Storage 存储桶时，您可以使用NetApp数据服务进行备份、分层和数据同步。 
 ---
 = 将NetApp数据服务与 Google Cloud Storage 存储桶结合使用
 :hardbreaks:
@@ -14,9 +14,9 @@ summary: 当您在NetApp控制台中发现 Google Cloud Storage 存储桶时，�
 
 
 [role="lead"]
-当您在NetApp控制台中发现 Google Cloud Storage 存储桶时，您可以使用NetApp数据服务进行备份、分层和数据同步。
+当您在NetApp Console中发现 Google Cloud Storage 存储桶时，您可以使用NetApp数据服务进行备份、分层和数据同步。
 
-* 使用* NetApp备份和恢复*将数据从本地ONTAP和Cloud Volumes ONTAP系统备份到 Google Cloud 对象存储。
+* 使用 * NetApp Backup and Recovery* 将数据从本地ONTAP和Cloud Volumes ONTAP系统备份到 Google Cloud 对象存储。
 +
 首先，转到系统页面，然后将本地ONTAP或Cloud Volumes ONTAP系统拖放到您的 Google Cloud Storage 系统上。
 
@@ -30,7 +30,7 @@ https://docs.netapp.com/us-en/data-services-backup-recovery/concept-ontap-backup
 +
 https://docs.netapp.com/us-en/data-services-cloud-tiering/task-tiering-onprem-gcp.html["详细了解如何将ONTAP数据分层到 Google Cloud Storage"^] 。
 
-* 使用* NetApp Copy and Sync* 将数据同步到 Google Cloud Storage 存储桶或从 Google Cloud Storage 存储桶同步数据。
+* 使用 * NetApp Copy and Sync* 将数据同步到 Google Cloud Storage 存储桶或从 Google Cloud Storage 存储桶同步数据。
 +
 首先，转到系统页面并将源系统拖放到目标系统上。您的 Google Cloud Storage 系统可以是源，也可以是目标。
 
@@ -38,4 +38,4 @@ https://docs.netapp.com/us-en/data-services-cloud-tiering/task-tiering-onprem-gc
 
 您还可以选择您的 Google 云端存储系统，然后单击“服务”面板中的“复制和同步”以将数据同步到云端存储桶或从云端存储桶同步数据。
 
-https://docs.netapp.com/us-en/data-services-copy-sync/concept-cloud-sync.html["了解有关NetApp复制和同步服务的更多信息"^] 。
+https://docs.netapp.com/us-en/data-services-copy-sync/concept-cloud-sync.html["了解有关NetApp Copy and Sync服务的更多信息"^] 。
