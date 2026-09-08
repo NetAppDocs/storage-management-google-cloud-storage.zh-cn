@@ -31,6 +31,7 @@ image:screenshot-edit-gcp-bucket.png["该屏幕截图显示了如何选择“编
 
 
 
+[[change-the-storage-class]]
 == 更改存储类别
 
 存储类别部分仅允许您进行某些更改：
@@ -43,6 +44,7 @@ image:screenshot-edit-gcp-bucket.png["该屏幕截图显示了如何选择“编
 
 
 
+[[add-or-change-labels-for-objects-in-the-bucket]]
 == 添加或更改存储桶中对象的标签
 
 标签是可用于对资源进行分组以识别应用程序、环境、区域、云提供商等的元数据。标签由一个键和一个值组成。您可以向存储桶添加标签，以便在将对象添加到存储桶时将标签应用于对象。您还可以更改和删除标签和标签值。
@@ -51,6 +53,7 @@ image:screenshot-edit-gcp-bucket.png["该屏幕截图显示了如何选择“编
 
 
 
+[[change-whether-turbo-replication-is-enabled-in-dual-region-locations]]
 == 更改双区域位置是否启用 Turbo 复制
 
 如果存储桶位于双区域位置，您可以启用或禁用涡轮复制模式。  “Turbo 复制”使您能够在 15 分钟内保证所有新写入对象的地理冗余。

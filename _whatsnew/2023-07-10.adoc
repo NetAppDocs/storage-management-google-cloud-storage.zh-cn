@@ -6,6 +6,7 @@
 
 
 
+[[ability-to-add-new-buckets-and-manage-existing-buckets-from-bluexp]]
 === 能够从BlueXP添加新存储桶并管理现有存储桶
 
 您可以在BlueXP Canvas 上查看 Google Cloud Storage 存储桶一段时间。现在您可以直接从BlueXP添加新的存储桶并更改现有存储桶的属性。 https://docs.netapp.com/us-en/storage-management-google-cloud-storage/task-add-gcp-bucket.html["了解如何添加新的 Google Cloud Storage 存储桶"] 。
